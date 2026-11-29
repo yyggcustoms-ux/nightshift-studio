@@ -1,26 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-10-24T13:27:37.757Z",
-      "agent": "echo",
-      "msg": "Wrote today's posts for 8 platforms"
-    },
-    {
-      "t": "2026-10-24T13:27:37.796Z",
-      "agent": "beacon",
-      "msg": "Rebuilt sitemap with 6 pages"
-    },
-    {
-      "t": "2026-10-24T18:21:52.639Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (457ms)"
-    },
-    {
-      "t": "2026-10-25T00:25:17.250Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (349ms)"
-    },
-    {
       "t": "2026-10-25T06:27:39.367Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (300ms)"
@@ -1499,6 +1479,26 @@
       "t": "2026-11-29T20:05:40.758Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (459ms)"
+    },
+    {
+      "t": "2026-11-29T21:11:26.152Z",
+      "agent": "scout",
+      "msg": "Picked today's topic: \"\"Cyber Monday social media marketing\"\""
+    },
+    {
+      "t": "2026-11-29T21:11:44.956Z",
+      "agent": "quill",
+      "msg": "Published \"Creating a Cyber Monday Social Media Strategy for Small E-commerce Businesses\""
+    },
+    {
+      "t": "2026-11-29T21:11:54.392Z",
+      "agent": "echo",
+      "msg": "Wrote today's posts for 8 platforms"
+    },
+    {
+      "t": "2026-11-29T21:11:54.430Z",
+      "agent": "beacon",
+      "msg": "Rebuilt sitemap with 42 pages"
     }
   ]
 }
