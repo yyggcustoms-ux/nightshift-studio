@@ -1,11 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-10-25T06:27:39.367Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (300ms)"
-    },
-    {
       "t": "2026-10-25T12:15:25.312Z",
       "agent": "ledger",
       "msg": "Sent the daily revenue report and today's growth plan to the owner"
@@ -1499,6 +1494,11 @@
       "t": "2026-11-29T21:11:54.430Z",
       "agent": "beacon",
       "msg": "Rebuilt sitemap with 42 pages"
+    },
+    {
+      "t": "2026-11-30T06:56:14.219Z",
+      "agent": "sentinel",
+      "msg": "All 4 health checks passed (555ms)"
     }
   ]
 }
