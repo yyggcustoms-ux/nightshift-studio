@@ -1,11 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-11-07T18:33:48.311Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (464ms)"
-    },
-    {
       "t": "2026-11-08T00:47:20.973Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (501ms)"
@@ -1499,6 +1494,11 @@
       "t": "2026-12-19T16:16:21.047Z",
       "agent": "ledger",
       "msg": "Sent the daily revenue report and today's growth plan to the owner"
+    },
+    {
+      "t": "2026-12-19T16:41:19.803Z",
+      "agent": "sentinel",
+      "msg": "All 4 health checks passed (370ms)"
     }
   ]
 }
