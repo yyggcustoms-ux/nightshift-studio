@@ -1,26 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-11-09T00:50:01.784Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (326ms)"
-    },
-    {
-      "t": "2026-11-09T07:14:27.854Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (343ms)"
-    },
-    {
-      "t": "2026-11-09T12:48:12.119Z",
-      "agent": "ledger",
-      "msg": "Sent the daily revenue report and today's growth plan to the owner"
-    },
-    {
-      "t": "2026-11-09T12:57:47.934Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (542ms)"
-    },
-    {
       "t": "2026-11-09T14:13:32.511Z",
       "agent": "scout",
       "msg": "Picked today's topic: \"\"holiday season resume tips\"\""
@@ -1499,6 +1479,26 @@
       "t": "2026-12-20T16:59:17.064Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (429ms)"
+    },
+    {
+      "t": "2026-12-20T17:37:56.267Z",
+      "agent": "scout",
+      "msg": "Picked today's topic: \"\"holiday job search tips\"\""
+    },
+    {
+      "t": "2026-12-20T17:38:11.371Z",
+      "agent": "quill",
+      "msg": "Published \"Last-Minute Holiday Season Job Search Strategies\""
+    },
+    {
+      "t": "2026-12-20T17:38:20.163Z",
+      "agent": "echo",
+      "msg": "Wrote today's posts for 8 platforms"
+    },
+    {
+      "t": "2026-12-20T17:38:20.211Z",
+      "agent": "beacon",
+      "msg": "Rebuilt sitemap with 62 pages"
     }
   ]
 }
