@@ -1,11 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-11-13T00:54:02.246Z",
-      "agent": "sentinel",
-      "msg": "All 4 health checks passed (339ms)"
-    },
-    {
       "t": "2026-11-13T07:00:27.227Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (434ms)"
@@ -1499,6 +1494,11 @@
       "t": "2026-12-24T22:35:15.298Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (385ms)"
+    },
+    {
+      "t": "2026-12-25T05:03:06.014Z",
+      "agent": "sentinel",
+      "msg": "All 4 health checks passed (298ms)"
     }
   ]
 }
