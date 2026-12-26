@@ -1,11 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-11-14T13:46:03.434Z",
-      "agent": "echo",
-      "msg": "Wrote today's posts for 8 platforms"
-    },
-    {
       "t": "2026-11-14T13:46:03.479Z",
       "agent": "beacon",
       "msg": "Rebuilt sitemap with 27 pages"
@@ -1499,6 +1494,11 @@
       "t": "2026-12-26T17:56:47.593Z",
       "agent": "beacon",
       "msg": "Rebuilt sitemap with 68 pages"
+    },
+    {
+      "t": "2026-12-26T21:30:31.372Z",
+      "agent": "sentinel",
+      "msg": "All 4 health checks passed (549ms)"
     }
   ]
 }
