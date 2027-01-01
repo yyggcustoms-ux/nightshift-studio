@@ -1,11 +1,6 @@
 {
   "log": [
     {
-      "t": "2026-11-19T21:14:06.069Z",
-      "agent": "beacon",
-      "msg": "Rebuilt sitemap with 32 pages"
-    },
-    {
       "t": "2026-11-20T00:23:26.801Z",
       "agent": "sentinel",
       "msg": "All 4 health checks passed (348ms)"
@@ -1499,6 +1494,11 @@
       "t": "2027-01-01T20:42:08.688Z",
       "agent": "beacon",
       "msg": "Rebuilt sitemap with 73 pages"
+    },
+    {
+      "t": "2027-01-01T23:21:55.855Z",
+      "agent": "sentinel",
+      "msg": "All 4 health checks passed (336ms)"
     }
   ]
 }
